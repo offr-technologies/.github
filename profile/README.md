@@ -2,7 +2,16 @@
 
 <img src="https://avatars.githubusercontent.com/u/325105546?v=4" alt="offr technologies logo" width="110" />
 
-<h1>offr technologies</h1>
+<pre>
+ ██████╗ ███████╗███████╗██████╗ 
+██╔═══██╗██╔════╝██╔════╝██╔══██╗
+██║   ██║█████╗  █████╗  ██████╔╝
+██║   ██║██╔══╝  ██╔══╝  ██╔══██╗
+╚██████╔╝██║     ██║     ██║  ██║
+ ╚═════╝ ╚═╝     ╚═╝     ╚═╝  ╚═╝
+                                 
+     T E C H N O L O G I E S     
+</pre>
 
 <p><strong>Building simple, reliable software that people enjoy using.</strong></p>
 
