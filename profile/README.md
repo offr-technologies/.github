@@ -3,14 +3,21 @@
 <img src="https://avatars.githubusercontent.com/u/325105546?v=4" alt="offr technologies logo" width="110" />
 
 <pre>
- ██████╗ ███████╗███████╗██████╗ 
-██╔═══██╗██╔════╝██╔════╝██╔══██╗
-██║   ██║█████╗  █████╗  ██████╔╝
-██║   ██║██╔══╝  ██╔══╝  ██╔══██╗
-╚██████╔╝██║     ██║     ██║  ██║
- ╚═════╝ ╚═╝     ╚═╝     ╚═╝  ╚═╝
-                                 
-     T E C H N O L O G I E S     
+   .            *                  .                 +           .   
+          +                 _.--""--._                    .          
+   .                      .'          '.                        *    
+                         /   .------.   \         .                  
+       *                |   /::::::::\   |              .-""-.       
+                        |   \::::::::/   |       ~~~~~~(      )~~~~~~
+    .                    \   '------'   /              '-..-'        
+                       .--'.__________.'--.                      +   
+   .-~~~~~~~~~~~~~~~~~/  |  [ ==== ]  |  \~~~~~~~~~~~~~~~~~-.        
+ .'         .        /  /|     ()     |\  \       *           '.     
+(     o             (__) |____________| (__)                o   )    
+ '.                      |     ||     |                       .'     
+   '-~~~~~~~~~~~~~~~~~~~~|_____||_____|~~~~~~~~~~~~~~~~~~~~~-'       
+     +          .        [_____][_____]           .                  
+            .                     *                       .          
 </pre>
 
 <p><strong>Building simple, reliable software that people enjoy using.</strong></p>
@@ -29,6 +36,21 @@
 offr technologies is a small, product-focused team. We design, build and ship software end to end, from the first idea to production, with care for quality, clarity and the people who use what we make.
 
 <!-- Edit the paragraph above to describe what offr builds and who it's for. -->
+
+### Currently building
+
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <img src="https://raw.githubusercontent.com/offr-technologies/.github/main/profile/assets/uabroad.png" alt="UAbroad" width="104" /><br />
+      <strong>UAbroad</strong>
+    </td>
+    <td align="center" width="200">
+      <img src="https://raw.githubusercontent.com/offr-technologies/.github/main/profile/assets/docavail.png" alt="DocAvail" width="104" /><br />
+      <strong>DocAvail</strong>
+    </td>
+  </tr>
+</table>
 
 ### What we value
 
