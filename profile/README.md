@@ -1,60 +1,41 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/325105546?v=4" alt="offr technologies" width="96" height="96" />
+<img src="https://avatars.githubusercontent.com/u/325105546?v=4" alt="offr technologies logo" width="110" />
 
-# offr technologies
+<h1>offr technologies</h1>
 
-**<!-- TODO: one-line tagline, e.g. "Making every offer count." -->**
+<p><strong>Building simple, reliable software that people enjoy using.</strong></p>
 
-[Website](#) · [Contact](#) · [Careers](#)
+<p>
+  <a href="https://github.com/offr-technologies"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-offr--technologies-181717?style=flat-square&logo=github" /></a>
+  <img alt="Status" src="https://img.shields.io/badge/status-building-2ea44f?style=flat-square" />
+</p>
 
 </div>
 
----
+<br />
 
-## 👋 About us
+### About
 
-<!-- TODO: 2–3 sentences on what offr builds, who it's for, and why it matters. -->
+offr technologies is a small, product-focused team. We design, build and ship software end to end, from the first idea to production, with care for quality, clarity and the people who use what we make.
 
-offr technologies builds <!-- product/area --> for <!-- audience -->. We care about shipping simple, reliable software and working in the open where we can.
+<!-- Edit the paragraph above to describe what offr builds and who it's for. -->
 
-## 🚀 What we're working on
+### What we value
 
-| Project | Description | Status |
-| ------- | ----------- | ------ |
-| <!-- repo-name --> | <!-- short description --> | 🟢 Active |
-| <!-- repo-name --> | <!-- short description --> | 🟡 In progress |
+- **Craft.** We sweat the details so our users don't have to.
+- **Simplicity.** Fewer moving parts and clear code that's easy to change.
+- **Ownership.** We ship, measure and improve what we build.
+- **Openness.** We share what we learn and welcome feedback.
 
-## 🛠️ Tech stack
+### Working with us
 
-<!-- TODO: keep only what you actually use -->
+- **Issues and ideas:** open an issue on the relevant repository.
+- **Contributions:** fork the repo, branch from `main` and open a pull request explaining what changed and why.
+- **Security:** please report vulnerabilities privately through the repository's *Security → Report a vulnerability* tab, not in a public issue.
 
-- **Frontend:** <!-- e.g. React, Next.js, TypeScript -->
-- **Backend:** <!-- e.g. Node.js, Python, PostgreSQL -->
-- **Infrastructure:** <!-- e.g. Docker, AWS, GitHub Actions -->
-
-## 🤝 Contributing
-
-We welcome issues and pull requests on our public repositories.
-
-1. Fork the repository and create a branch from `main`.
-2. Make your change, with tests where they apply.
-3. Open a pull request describing what changed and why.
-
-Please be respectful and constructive in all discussions.
-
-## 🔒 Security
-
-If you find a security issue, please **do not** open a public issue. Report it privately to <!-- security@your-domain -->.
-
-## 📬 Get in touch
-
-- 🌐 Website: <!-- https://... -->
-- ✉️ Email: <!-- hello@your-domain -->
-- 💼 LinkedIn / X: <!-- links -->
-
----
+<br />
 
 <div align="center">
-<sub>© 2026 offr technologies</sub>
+<sub>© 2026 offr technologies · All rights reserved</sub>
 </div>
